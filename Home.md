@@ -1,6 +1,6 @@
 Welcome to the branchr-server wiki!
 
-### [Data Model](/data-model)
+### [Data Model](Data-Model)
 
-### [REST API](/REST-API)
+### [REST API](REST-API)
 
