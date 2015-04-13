@@ -1,11 +1,13 @@
 
 [TODO] Log-in<br>
+[TODO] Address authentication generally<br>
 [TODO] Handle whether a user is logged in or not<br>
 [TODO] Saving / persisting to db
+[TODO] Handle posting likes
 
 ### Home
 
-`GET /sort=<'recent'-or-'popular'-or-'random'>`
+`GET /sort=:'recent'-or-'popular'-or-'random'`
 
 NOTE: The `code` attribute of the `contribution` object is intended to be for a specific contribution.  That is, it's expected that server has integrated the code from the content-engine and the inputs specified by the contributor, and provided it as said `code` attribute.  
 
@@ -123,8 +125,6 @@ ___
 ___
 ### User
 
-[TODO] Address authentication generally
-
 ##### Login:
 
 `POST ...`
@@ -134,6 +134,8 @@ ___
 ##### Creating a new user:
 
 `GET /users/new`
+
+`POST ...`
 
 [TODO]
 
@@ -187,6 +189,8 @@ ___
 [TODO]
 
 ##### Updating content-engine:
+
+`PATCH ...`
 
 [TODO]
 
