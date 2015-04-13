@@ -2,7 +2,7 @@
 [TODO] Log-in<br>
 [TODO] Address authentication generally<br>
 [TODO] Handle whether a user is logged in or not<br>
-[TODO] Saving / persisting to db
+[TODO] Saving / persisting to db<br>
 [TODO] Handle posting likes
 
 ### Home
