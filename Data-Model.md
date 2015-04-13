@@ -75,8 +75,19 @@ A example of mongo document from `content-engines` collection
                     "html" : <developer-provided-code>,
                     "css" : <developer-provided-code>,
                     "javascript" : <developer-provided-code>
-                 }
-    }
+                 },
+         "inputs" : [
+                      { 
+                        "type" : <type-identifier>,
+                        "name" : <developer-provided-name>,
+                      },
+                      ...
+                      { 
+                        "type" : <type-identifier>,
+                        "name" : <developer-provided-name>,
+                      }
+                    ]
+      }
 ___
 ### Contributions
     {
@@ -98,11 +109,13 @@ ___
                     { 
                         "type" : <type-identifier>,
                         "name" : <developer-provided-name>,
+                        "value" : <contributor-provided-value>
                     },
                     ...
                     { 
                         "type" : <type-identifier>,
                         "name" : <developer-provided-name>,
+                        "value" : <contributor-provided-value>
                     }
                   ]
     }
