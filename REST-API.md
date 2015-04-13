@@ -1,7 +1,7 @@
 
-**[TODO]** Log-in
-**[TODO]** Handle whether a user is logged in or not
-**[TODO]** Saving / persisting to db
+[TODO] Log-in
+[TODO] Handle whether a user is logged in or not
+[TODO] Saving / persisting to db
 
 ### Home
 
@@ -26,7 +26,7 @@ ___
 
 `/develop?content-engine=new`
 
-**[TODO]**
+[TODO]
 
 ##### Accessing an existing content-engine: 
 
@@ -61,9 +61,9 @@ ___
 
 ##### Creating a new contribution:
 
-**[TODO]**
-
 `/contribute?contribution=new`
+
+[TODO]
 
 ##### Accessing a saved contribution:
 
