@@ -19,7 +19,7 @@ An example of a mongo document from `users` collection
         "bio" : <user-provided-text>
     }
 ___
-### User activities
+### Activities
 
 An example of mongo document from `activities` collection
 
