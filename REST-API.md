@@ -22,6 +22,14 @@ ___
 ___
 ### Developer tools
 
+##### Creating a new content-engine:
+
+`/develop?content-engine=new`
+
+**[TODO]**
+
+##### Accessing an existing content-engine: 
+
 `/develop?content-engine=<mongodb-content-engine-id>`
 
 	{
@@ -51,13 +59,13 @@ ___
 
 ### Contribute
 
-##### Creating a new contribution
+##### Creating a new contribution:
 
 **[TODO]**
 
 `/contribute?contribution=new`
 
-##### Accessing a saved contribution
+##### Accessing a saved contribution:
 
 `/contribute?contribution=<mongodb-contribution-id>`
 
