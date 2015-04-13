@@ -101,9 +101,9 @@ ___
                     <user-id-n>
                   ],
         "sources" : [
-                        <developer-provided-string-1>,
+                        <contributor-provided-string-1>,
                         ...
-                        <developer-provided-string-2>
+                        <contributor-provided-string-2>
                     ],
         "inputs" : [
                     { 
