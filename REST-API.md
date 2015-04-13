@@ -51,7 +51,13 @@ ___
 
 ### Contribute
 
-**[TODO]** how to request 'new' contribution
+##### Creating a new contribution
+
+**[TODO]**
+
+`/contribute?contribution=new`
+
+##### Accessing a saved contribution
 
 `/contribute?contribution=<mongodb-contribution-id>`
 
