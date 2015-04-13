@@ -2,7 +2,7 @@ Branchr uses a MongDB database. The following defines what the collections withi
 
 The document schema's below are not to be confused with the [REST API](/rest-api) definition.  They define the *what* and *how* of the Branchr database, not what is returned to the client by the server through the use of the API.
 
-**[TODO]** Define how `configure` code provided by a developer (along with the content-engine code) interfaces with the `inputs` data provided by a contributor. 
+[TODO] Define how `configure` code provided by a developer (along with the content-engine code) interfaces with the `inputs` data provided by a contributor. 
 ___
 ### Users
 
@@ -47,7 +47,6 @@ A example of mongo document from `content-engines` collection
 
     {
         "_id" : <mongodb-content-engine-id>,
-        ""
         "developer" : <mongodb-user-id>,
         "parent" : <mongodb-content-engine-id>,
         "title" : <developer-provided-string>,
