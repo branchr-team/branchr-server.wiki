@@ -4,7 +4,7 @@ The document schema's below are not to be confused with the [REST API](/rest-api
 
 **[TODO]** Define how `configure` code provided by a developer (along with the content-engine code) interfaces with the `inputs` data provided by a contributor. 
 ___
-### User account
+### Users
 
 An example of a mongo document from `users` collection
 
@@ -19,7 +19,7 @@ An example of a mongo document from `users` collection
         "bio" : <user-provided-text>
     }
 ___
-### User activity
+### User activities
 
 An example of mongo document from `activities` collection
 
@@ -41,7 +41,7 @@ An example of mongo document from `activities` collection
         }
     ]
 ___
-### Content engine
+### Content engines
 
 A example of mongo document from `content-engines` collection
 
@@ -78,7 +78,7 @@ A example of mongo document from `content-engines` collection
                  }
     }
 ___
-### Contribution
+### Contributions
     {
         "_id" : <mongodb-contribution-id>,
         "contributor" : <mongodb-user-id>,
