@@ -5,7 +5,7 @@
 
 ### Home
 
-`/explore?sort=<'recent'-or-'popular'-or-'random'>`
+`GET /sort=<'recent'-or-'popular'-or-'random'>`
 
 NOTE: The `code` attribute of the `contribution` object is intended to be for a specific contribution.  That is, it's expected that server has integrated the code from the content-engine and the inputs specified by the contributor, and provided it as said `code` attribute.  
 
@@ -63,7 +63,7 @@ NOTE: The `code` attribute of the `contribution` object is intended to be for a 
 ___
 ### Content-engine feed
 
-`/explore?content-engine=<mongodb-content-engine-id>&sort=<'recent'-or-'popular'-or-'random'>``
+`GET /content-engines/:content-engine-id&sort=:'recent'-or-'popular'-or-'random'`
 
 	[
 		{
@@ -125,21 +125,25 @@ ___
 
 [TODO] Address authentication generally
 
-##### Creating a new user:
-
-`/login/?user=new`
-
-[TODO]
-
 ##### Login:
 
-`/login?user=new`
+`POST ...`
 
 [TODO]
+
+##### Creating a new user:
+
+`GET /users/new`
+
+[TODO]
+
+##### Updating user:
+
+`PATCH /users/:user-id`
 
 ##### Accessing existing user:
 
-`/explore?user=<mongodb-user-id>` 
+`GET /users/:user-id` 
 
 	{
 		"user" : { 
@@ -178,13 +182,17 @@ ___
 
 ##### Creating a new content-engine:
 
-`/develop?content-engine=new`
+`GET /content-engines/new`
+
+[TODO]
+
+##### Updating content-engine:
 
 [TODO]
 
 ##### Accessing an existing content-engine: 
 
-`/develop?content-engine=<mongodb-content-engine-id>`
+`GET /content-engines/:content-engine-id`
 
 	{
 		"content-engine" : {
@@ -215,13 +223,13 @@ ___
 
 ##### Creating a new contribution:
 
-`/contribute?contribution=new`
+`PUT /contributions/new`
 
 [TODO]
 
 ##### Accessing a saved contribution:
 
-`/contribute?contribution=<mongodb-contribution-id>`
+`GET /contributions/:contribution-id`
 
 	{
 		"content-engine" : {
