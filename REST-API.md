@@ -1,23 +1,177 @@
 
-[TODO] Log-in
-[TODO] Handle whether a user is logged in or not
+[TODO] Log-in<br>
+[TODO] Handle whether a user is logged in or not<br>
 [TODO] Saving / persisting to db
 
 ### Home
 
 `/explore?sort=<'recent'-or-'popular'-or-'random'>`
 
+NOTE: The `code` attribute of the `contribution` object is intended to be for a specific contribution.  That is, it's expected that server has integrated the code from the content-engine and the inputs specified by the contributor, and provided it as said `code` attribute.  
 
+	[
+		{
+			"content-engine" : {
+				"_id" : <mongodb-content-engine-id>,
+				"title" : <developer-provided-string>,
+				"developer" : {
+					"_id" : <mongodb-user-id>,
+					"username" : <user-provided-string>
+				},
+				"number-contributions" : <length-of-contributions>,
+				"number-likes" : <length-of-likes>,
+				"sources" : [
+			        <developer-provided-string-1>,
+			        ...
+			        <developer-provided-string-2>
+			    ],
+			    "tags" : [
+			        <tag-1>,
+			        ...
+			        <tag-n>
+			    ]
+			},
+			"contribution" : {
+				"_id" : <mongodb-contribution-id>,
+		        "title" : <contributor-provided-string>,
+		        "code" : {
+			        "configure" : <developer-provided-code>,
+			        "html" : <developer-provided-code>,
+			        "css" : <developer-provided-code>,
+			        "javascript" : <developer-provided-code>
+			    },
+		        "contributor" : {
+		        	"_id" : <mongodb-user-id>,
+		        	"username" : <user-provided-string>
+		        },
+		        "number-likes" : <length-of-likes>,
+				"sources" : [
+			        <developer-provided-string-1>,
+			        ...
+			        <developer-provided-string-2>
+			    ],
+			    "tags" : [
+			        <tag-1>,
+			        ...
+			        <tag-n>
+			    ]
+			}
+	    },
+	    ...
+	]
 
 ___
 ### Content-engine feed
 
 `/explore?content-engine=<mongodb-content-engine-id>&sort=<'recent'-or-'popular'-or-'random'>``
 
+	[
+		{
+			"content-engine" : {
+				"_id" : <mongodb-content-engine-id>,
+				"title" : <developer-provided-string>,
+				"developer" : {
+					"_id" : <mongodb-user-id>,
+					"username" : <user-provided-string>
+				},
+				"number-contributions" : <length-of-contributions>,
+				"number-likes" : <length-of-likes>,
+				"sources" : [
+			        <developer-provided-string-1>,
+			        ...
+			        <developer-provided-string-2>
+			    ],
+			    "tags" : [
+			        <tag-1>,
+			        ...
+			        <tag-n>
+			    ]
+			},
+			"contributions" : [
+				{
+					"_id" : <mongodb-contribution-id>,
+			        "title" : <contributor-provided-string>,
+			        "code" : {
+				        "configure" : <developer-provided-code>,
+				        "html" : <developer-provided-code>,
+				        "css" : <developer-provided-code>,
+				        "javascript" : <developer-provided-code>
+					},
+			        "contributor" : {
+			        	"_id" : <mongodb-user-id>,
+			        	"username" : <user-provided-string>
+			        },
+			        "number-likes" : <length-of-likes>,
+					"sources" : [
+				        <developer-provided-string-1>,
+				        ...
+				        <developer-provided-string-2>
+				    ],
+				    "tags" : [
+				        <tag-1>,
+				        ...
+				        <tag-n>
+				    ]
+				},
+				...
+			]
+			
+	    },
+	    ...
+	]
+
 ___
-### User profile
+### User
+
+[TODO] Address authentication generally
+
+##### Creating a new user:
+
+`/login/?user=new`
+
+[TODO]
+
+##### Login:
+
+`/login?user=new`
+
+[TODO]
+
+##### Accessing existing user:
 
 `/explore?user=<mongodb-user-id>` 
+
+	{
+		"user" : { 
+	        "_id": <mongodb-user-id>,
+	        "username" : <user-chosen-string>,
+	        "fname" : <user-provided-first-name>,
+	        "lname" : <user-provided-last-name>,
+	        "role" : <'explorer'-or-'contributor'-or-'developer'>,
+	        "image" : <uri-to-profile-image>,
+	        "joined" : <when-account-created>,
+	        "bio" : <user-provided-text>
+	    },
+	 	"activities" : {
+	 		[
+		        { 
+		            "_id": <mongodb-activity-id>,
+		            "type" : <'like'-or-'contribute'-or-'develop'>,
+		            "content_engine" : <content-engine-id>,
+		            "contribution" : <contribution-id>,
+		            "when" : <when-activity-logged>,
+		        },
+		            ...
+		        { 
+		            "_id": <mongodb-activity-id>,
+		            "type" : <'like'-or-'contribute'-or-'develop'>,
+		            "content_engine" : <content-engine-id>,
+		            "contribution" : <contribution-id>,
+		            "when" : <when-activity-logged>,
+		        }
+		    ]
+	 	}   
+	}
 
 ___
 ### Developer tools
