@@ -2,7 +2,7 @@
 [TODO] Log-in<br>
 [TODO] Address authentication generally<br>
 [TODO] Handle whether a user is logged in or not<br>
-[TODO] Saving / persisting to db<br>
+[TODO] Saving / persisting to db
 [TODO] Handle posting likes
 
 ### Home
@@ -67,17 +67,42 @@ ___
 
 `GET /content-engines/:content-engine-id&sort=:'recent'-or-'popular'-or-'random'`
 
-	[
-		{
-			"content-engine" : {
-				"_id" : <mongodb-content-engine-id>,
-				"title" : <developer-provided-string>,
-				"developer" : {
-					"_id" : <mongodb-user-id>,
-					"username" : <user-provided-string>
+	{
+		"content-engine" : {
+			"_id" : <mongodb-content-engine-id>,
+			"title" : <developer-provided-string>,
+			"developer" : {
+				"_id" : <mongodb-user-id>,
+				"username" : <user-provided-string>
+			},
+			"number-contributions" : <length-of-contributions>,
+			"number-likes" : <length-of-likes>,
+			"sources" : [
+		        <developer-provided-string-1>,
+		        ...
+		        <developer-provided-string-2>
+		    ],
+		    "tags" : [
+		        <tag-1>,
+		        ...
+		        <tag-n>
+		    ]
+		},
+		"contributions" : [
+			{
+				"_id" : <mongodb-contribution-id>,
+		        "title" : <contributor-provided-string>,
+		        "code" : {
+			        "configure" : <developer-provided-code>,
+			        "html" : <developer-provided-code>,
+			        "css" : <developer-provided-code>,
+			        "javascript" : <developer-provided-code>
 				},
-				"number-contributions" : <length-of-contributions>,
-				"number-likes" : <length-of-likes>,
+		        "contributor" : {
+		        	"_id" : <mongodb-user-id>,
+		        	"username" : <user-provided-string>
+		        },
+		        "number-likes" : <length-of-likes>,
 				"sources" : [
 			        <developer-provided-string-1>,
 			        ...
@@ -89,38 +114,10 @@ ___
 			        <tag-n>
 			    ]
 			},
-			"contributions" : [
-				{
-					"_id" : <mongodb-contribution-id>,
-			        "title" : <contributor-provided-string>,
-			        "code" : {
-				        "configure" : <developer-provided-code>,
-				        "html" : <developer-provided-code>,
-				        "css" : <developer-provided-code>,
-				        "javascript" : <developer-provided-code>
-					},
-			        "contributor" : {
-			        	"_id" : <mongodb-user-id>,
-			        	"username" : <user-provided-string>
-			        },
-			        "number-likes" : <length-of-likes>,
-					"sources" : [
-				        <developer-provided-string-1>,
-				        ...
-				        <developer-provided-string-2>
-				    ],
-				    "tags" : [
-				        <tag-1>,
-				        ...
-				        <tag-n>
-				    ]
-				},
-				...
-			]
-			
-	    },
-	    ...
-	]
+			...
+		]
+	}
+
 
 ___
 ### User
