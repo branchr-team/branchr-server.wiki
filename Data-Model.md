@@ -98,7 +98,7 @@ ___
         "contributor" : <mongodb-user-id>,
         "title" : <contributor-provided-string>,
         "initialized" : <date-time-of-creation>,
-        "launched" : <date-time-of-launch>,
+        "submitted" : <date-time-of-launch>,
         "content-engine" : <mongodb-content-engine-id>,
         "likes" : [
             <user-id-1>,
