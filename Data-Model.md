@@ -1,4 +1,4 @@
-Branchr uses a MongDB database. The following defines what the collections within that database look like, and what a document from each collection looks like. 
+Branchr uses a MongDB. The following defines what the collections within that database look like, and what a document from each collection looks like. 
 
 The document schema's below are not to be confused with the [REST API](/rest-api) definition.  They define the *what* and *how* of the Branchr database, not what is returned to the client by the server through the use of the API.
 
